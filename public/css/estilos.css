@@ -1,25 +1,46 @@
-/* Reset básico */
+/* =========================
+   RESET BÁSICO
+========================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Estilo general del cuerpo */
+/* =========================
+   ESTILO GENERAL
+========================= */
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f4f6f9;
     color: #333;
+    max-width: 900px;
+    margin: 40px auto;
     padding: 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
-/* Títulos */
+/* =========================
+   TÍTULOS
+========================= */
 h1 {
     margin-bottom: 20px;
     color: #1e3a8a;
 }
 
-/* Listas */
+/* =========================
+   PÁRRAFOS
+========================= */
+p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* =========================
+   LISTAS
+========================= */
 ul {
     margin: 20px 0;
     padding-left: 20px;
@@ -29,21 +50,40 @@ li {
     margin-bottom: 8px;
 }
 
-/* Navegación */
+/* =========================
+   NAVEGACIÓN
+========================= */
 nav {
     margin-top: 30px;
     padding: 15px;
     background-color: #1e3a8a;
     border-radius: 8px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin-right: 15px;
     font-weight: bold;
+    transition: opacity 0.3s ease;
 }
 
 nav a:hover {
-    text-decoration: underline;
+    opacity: 0.8;
+}
+
+/* =========================
+   RESPONSIVE BÁSICO
+========================= */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
 }
