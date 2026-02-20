@@ -1,24 +1,23 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Mis Habilidades</title>
-    <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
-</head>
-<body>
-    <h1>Mis Habilidades</h1>
+@extends('layouts.app')
 
-    <ul>
-        <li>HTML y CSS</li>
-        <li>PHP básico</li>
-        <li>Git y control de versiones</li>
-        <li>Laravel (nivel inicial)</li>
-    </ul>
+@section('title', 'Habilidades')
 
-    <nav>
-        <a href="/">Inicio</a> |
-        <a href="/perfil">Perfil</a> |
-        <a href="/perfil/intereses">Intereses</a> |
-        <a href="/perfil/metas">Metas</a>
-    </nav>
-</body>
-</html>
+@section('content')
+
+<div class="card">
+    <h2 class="section-title">Habilidades Técnicas</h2>
+    <p>
+        PHP básico, Laravel inicial, estructuración de rutas,
+        uso de Git y organización clara de proyectos.
+    </p>
+
+    <div class="divider"></div>
+
+    <h2 class="section-title">Competencias Personales</h2>
+    <p>
+        Análisis estructurado, planificación, disciplina académica
+        y enfoque en mejora progresiva.
+    </p>
+</div>
+
+@endsection

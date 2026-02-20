@@ -1,24 +1,23 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Mis Metas</title>
-    <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
-</head>
-<body>
-    <h1>Mis Metas</h1>
+@extends('layouts.app')
 
-    <ul>
-        <li>Convertirme en desarrolladora backend sólida</li>
-        <li>Dominar Laravel y buenas prácticas</li>
-        <li>Trabajar en proyectos profesionales</li>
-        <li>Seguir aprendiendo constantemente</li>
-    </ul>
+@section('title', 'Metas')
 
-    <nav>
-        <a href="/">Inicio</a> |
-        <a href="/perfil">Perfil</a> |
-        <a href="/perfil/intereses">Intereses</a> |
-        <a href="/perfil/habilidades">Habilidades</a>
-    </nav>
-</body>
-</html>
+@section('content')
+
+<div class="card">
+    <h2 class="section-title">Meta Académica</h2>
+    <p>
+        Fortalecer mis fundamentos en backend hasta alcanzar autonomía técnica
+        y claridad conceptual.
+    </p>
+
+    <div class="divider"></div>
+
+    <h2 class="section-title">Meta Profesional</h2>
+    <p>
+        Diseñar sistemas coherentes, mantenibles y bien estructurados,
+        donde cada decisión tenga una justificación técnica clara.
+    </p>
+</div>
+
+@endsection

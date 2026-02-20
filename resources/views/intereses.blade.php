@@ -1,26 +1,23 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Mis Intereses</title>
-    <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
-</head>
-<body>
-    <h1>Mis Intereses</h1>
+@extends('layouts.app')
 
-    <p>Estos son algunos de mis intereses personales y académicos:</p>
+@section('title', 'Intereses')
 
-    <ul>
-        <li>Tecnología e innovación</li>
-        <li>Desarrollo de software</li>
-        <li>Diseño web</li>
-        <li>Aprendizaje continuo</li>
-    </ul>
+@section('content')
 
-    <nav>
-        <a href="/">Inicio</a> |
-        <a href="/perfil">Perfil</a> |
-        <a href="/perfil/habilidades">Habilidades</a> |
-        <a href="/perfil/metas">Metas</a>
-    </nav>
-</body>
-</html>
+<div class="card">
+    <h2 class="section-title">Intereses Técnicos</h2>
+    <p>
+        Diseño limpio de código, separación de responsabilidades,
+        modelado de datos y claridad en la estructura de proyectos.
+    </p>
+
+    <div class="divider"></div>
+
+    <h2 class="section-title">Intereses Intelectuales</h2>
+    <p>
+        Procesos complejos, análisis profundo y desarrollo de criterio propio.
+        Me interesa comprender antes que ejecutar de forma automática.
+    </p>
+</div>
+
+@endsection

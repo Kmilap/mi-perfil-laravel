@@ -1,18 +1,24 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Mi Perfil</title>
-    <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
-</head>
-<body>
-    <h1>Mi Perfil</h1>
-    <p>Esta es mi página de perfil.</p>
+@extends('layouts.app')
 
-    <nav>
-        <a href="/">Inicio</a> |
-        <a href="/perfil/intereses">Intereses</a> |
-        <a href="/perfil/habilidades">Habilidades</a> |
-        <a href="/perfil/metas">Metas</a>
-    </nav>
-</body>
-</html>
+@section('title', 'Perfil')
+
+@section('content')
+
+<div class="card">
+    <h2 class="section-title">Perfil</h2>
+
+    <p>
+        Estudiante de Ingeniería de Sistemas con interés principal en 
+        <span class="highlight">desarrollo backend y arquitectura estructurada</span>.
+        Me atrae entender cómo se organizan los sistemas y cómo se toman decisiones técnicas coherentes.
+    </p>
+
+    <div class="divider"></div>
+
+    <p>
+        Combino análisis lógico con autocrítica constante. 
+        Busco consolidar fundamentos sólidos antes de avanzar a niveles más complejos.
+    </p>
+</div>
+
+@endsection
