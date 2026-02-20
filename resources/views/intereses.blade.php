@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>Mis Intereses</title>
+    <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
 </head>
 <body>
     <h1>Mis Intereses</h1>
